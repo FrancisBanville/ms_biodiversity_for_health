@@ -11,8 +11,8 @@ and Interchange DTD v1.2 20190208//EN" "JATS-archivearticle1.dtd">
 
 
 <title-group>
-<article-title>The Global Biodiversity Framework supports global
-assessment of One Health actions</article-title>
+<article-title>The Global Biodiversity Framework supports the assessment
+of One Health actions</article-title>
 </title-group>
 
 <contrib-group>
@@ -24,7 +24,8 @@ assessment of One Health actions</article-title>
 </name>
 <string-name>Francis Banville</string-name>
 
-<email>francis.banville@umontreal.ca</email>
+<email>francis.banville@umontreal.ca; 1375 Thérèse-Lavoie-Roux Avenue,
+Montreal, QC H2V 0B3, Canada; +1 (438) 495-0910</email>
 <role vocab="https://credit.niso.org" vocab-term="writing – original
 draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">writing
 – original draft</role>
@@ -62,9 +63,9 @@ editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writin
 <contrib-id contrib-id-type="orcid">0000-0001-6960-8434</contrib-id>
 <name>
 <surname>Carlson</surname>
-<given-names>Colin</given-names>
+<given-names>Colin J.</given-names>
 </name>
-<string-name>Colin Carlson</string-name>
+<string-name>Colin J. Carlson</string-name>
 
 <role vocab="https://credit.niso.org" vocab-term="writing – review &amp;
 editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">writing
@@ -228,7 +229,9 @@ Medicine</institution>
 
 </aff>
 <author-notes>
-<corresp id="cor-1">francis.banville@umontreal.ca</corresp>
+<corresp id="cor-1">francis.banville@umontreal.ca; 1375
+Thérèse-Lavoie-Roux Avenue, Montreal, QC H2V 0B3, Canada; +1 (438)
+495-0910</corresp>
 </author-notes>
 
 
@@ -246,14 +249,14 @@ Medicine</institution>
 <p>The One Health approach promotes collaboration across disciplines to
 enhance the health of humans, animals, plants, and the environment.
 Recently developed by the Quadripartite organizations, the One Health
-Joint Plan of Action (2022-2026) supports countries in adopting the One
+Joint Plan of Action (2022-2029) supports countries in adopting the One
 Health approach through six action tracks. The tracks address multiple
 aspects of biodiversity, containing guiding actions on: One Health
 capacity-building (track 1), zoonotic diseases (tracks 2 and 3), food
 and agriculture (track 4), antimicrobial resistance (track 5), and
 environmental health (track 6). However, there are currently no
 indicators for monitoring the implementation, state and progress of
-these tracks. Our research examines the extent to which they can be
+these tracks. Our research examines the extent to which they could be
 assessed by the existing monitoring framework of the Kunming-Montreal
 Global Biodiversity Framework (KM-GBF) of the Convention on Biological
 Diversity (CBD). We evaluated (1) the link between each indicator of the
@@ -261,14 +264,14 @@ KM-GBF monitoring framework and human, animal, plant, and environmental
 health, respectively, and (2) the usability of these indicators for
 monitoring the action tracks. We found that 75% of the KM-GBF indicators
 are associated with either human (56%), animal (53%), plant (51%), or
-environmental (63%) health, and that 91% of them can be used for
-monitoring at least one action track. Reusing existing indicators
-alleviates the costs associated with the development and measurement of
-new indicators, thus improving the efficiency of monitoring systems. Our
-work supports the idea that multilateral progress on the monitoring of
-biodiversity, through its indissociability from all facets of health,
-provides a way to retrospectively and prospectively measure progress on
-ambitious One Health actions.</p>
+environmental (63%) health, and that 91% of them could potentially be
+used for monitoring at least one action track. Reusing existing
+indicators alleviates the costs associated with the development and
+measurement of new indicators, thus improving the efficiency of
+monitoring systems. Our work supports the idea that multilateral
+progress on the monitoring of biodiversity, through its indissociability
+from all facets of health, provides a way to retrospectively and
+prospectively measure progress on ambitious One Health actions.</p>
 </abstract>
 <kwd-group kwd-group-type="author">
 <kwd>biodiversity indicators</kwd>
@@ -291,288 +294,279 @@ ambitious One Health actions.</p>
 <sec id="introduction">
   <title>Introduction</title>
   <p>Human health responds to changes in biodiversity in complex and
-  sometimes opposite ways
-  (<xref alt="Robinson et al., 2024" rid="ref-Robinson2024Biodiversity" ref-type="bibr">Robinson
-  et al., 2024</xref>). On one hand, biodiversity supplies food,
-  shelter, and medicine that are vital to human health
-  (<xref alt="Diaz et al., 2018" rid="ref-Diaz2018Assessing" ref-type="bibr"><named-content content-type="nocase">Diaz
-  et al.</named-content>, 2018</xref>). On the other hand, infectious
-  diseases originating in wildlife are a serious threat to human health,
-  the transmission of pathogens from animals to humans being a major
-  cause of disease outbreaks
-  (<xref alt="K. E. Jones et al., 2008" rid="ref-Jones2008Global" ref-type="bibr">K.
-  E. Jones et al., 2008</xref>). Ecosystem services, such as climate
-  stabilization, air and water filtration, and natural hazards
-  mitigation, support human societies by maintaining safe and adequate
-  environmental conditions
-  (<xref alt="Jackson et al., 2013" rid="ref-Jackson2013Linking" ref-type="bibr">Jackson
-  et al., 2013</xref>). However, plant diseases can hinder ecosystem
-  services, e.g. through food contamination or the reduction in food
-  production
-  (<xref alt="Al-Sadi, 2017" rid="ref-Al-Sadi2017Impact" ref-type="bibr">Al-Sadi,
-  2017</xref>). The main threats to biodiversity (biological invasions,
-  climate change, habitat loss, overexploitation, and pollution; Bellard
-  et al.
-  (<xref alt="2022" rid="ref-Bellard2022Rankinga" ref-type="bibr">2022</xref>))
+  sometimes contradictory ways
+  [<xref alt="1" rid="ref-Robinson2024Biodiversity" ref-type="bibr">1</xref>].
+  On one hand, biodiversity supplies food, shelter, and medicine that
+  are vital to human health
+  [<xref alt="2" rid="ref-Diaz2018Assessing" ref-type="bibr">2</xref>].
+  On the other hand, infectious diseases originating in wildlife are a
+  serious threat to human health, the transmission of pathogens from
+  animals to humans being a major cause of disease outbreaks
+  [<xref alt="3" rid="ref-Jones2008Global" ref-type="bibr">3</xref>].
+  Ecosystem services, such as climate stabilization, air and water
+  filtration, and natural hazards mitigation, support human societies by
+  maintaining safe and adequate environmental conditions
+  [<xref alt="4" rid="ref-Jackson2013Linking" ref-type="bibr">4</xref>].
+  However, animal and plant diseases can hinder ecosystem services,
+  e.g. through food contamination or the reduction in food production
+  [<xref alt="5" rid="ref-Al-Sadi2017Impact" ref-type="bibr">5</xref>].
+  The main threats to biodiversity (biological invasions, climate
+  change, habitat loss, overexploitation, and pollution
+  [<xref alt="6" rid="ref-Bellard2022Rankinga" ref-type="bibr">6</xref>])
   all impact human health, notably by driving the emergence of
-  infectious
-  diseases(<xref alt="Carlson et al., 2025" rid="ref-Carlson2025Pathogens" ref-type="bibr">Carlson
-  et al., 2025</xref>). Because biodiversity and human health are highly
-  interconnected, both can be monitored using a similar set of tools
-  (<xref alt="Poisot et al., 2025" rid="ref-Poisot2025Biodiversity" ref-type="bibr">Poisot
-  et al., 2025</xref>).</p>
+  infectious diseases
+  [<xref alt="7" rid="ref-Carlson2025Pathogens" ref-type="bibr">7</xref>].
+  Because biodiversity and human health are highly interconnected, both
+  can be monitored using a similar set of tools
+  [<xref alt="8" rid="ref-Poisot2025Biodiversity" ref-type="bibr">8</xref>].</p>
   <p>The One Health approach
-  (<xref alt="OHHLEP et al., 2022" rid="ref-PanelOHHLEP2022Onea" ref-type="bibr">OHHLEP
-  et al., 2022</xref>;
-  <xref alt="Winkler et al., 2025" rid="ref-Winkler2025Lancet" ref-type="bibr">Winkler
-  et al., 2025</xref>) recognizes the importance of biodiversity for
-  public health
-  (<xref alt="Winkler et al., 2025" rid="ref-Winkler2025Lancet" ref-type="bibr">Winkler
-  et al., 2025</xref>). It addresses complex public health challenges at
-  the interface between human, animal, plant, and environmental health
-  (<xref alt="Rabinowitz &amp; Conti, 2013" rid="ref-Rabinowitz2013Linksa" ref-type="bibr">Rabinowitz
-  &amp; Conti, 2013</xref>) by promoting collaboration between health
-  professionals, veterinarians, and biologists. The One Health Joint
-  Plan of Action (OH JPA) (2022-2026) is an action-oriented framework
-  aimed at advancing One Health principles by 2026
-  (<xref alt="Quadripartite organizations, 2022" rid="ref-Organization2022One" ref-type="bibr">Quadripartite
-  organizations, 2022</xref>). Developed by the Quadripartite
-  organizations, which is a strategic partnership between the Food and
-  Agriculture Organization of the United Nations (FAO), the United
-  Nations Environment Programme (UNEP), the World Organisation for
-  Animal Health (WOAH), and the World Health Organization (WHO), the OH
-  JPA contains 19 actions that countries can take to improve One Health
-  capacity-building, political commitment, governance structure,
-  funding, and knowledge systems. These actions form six tracks that
-  collectively seek to strengthen health systems (track 1), prevent
-  zoonotic diseases (tracks 2 and 3), improve food safety (track 4),
-  reduce antimicrobial resistance (track 5), and stop environmental
-  degradation (track 6). As we enter the final year of the plan, there
-  is a need to generate clear and objective information regarding the
-  progress made since its adoption in 2022. This evaluation is essential
-  given the non-binding nature of the OH JPA, as it would encourage
-  effective policy development by the States and inform the development
-  of the next version of the plan. However, there are currently no
-  indicators for monitoring the implementation of this plan.</p>
+  [<xref alt="9" rid="ref-PanelOHHLEP2022Onea" ref-type="bibr">9</xref>,<xref alt="10" rid="ref-Winkler2025Lancet" ref-type="bibr">10</xref>]
+  recognizes the importance of biodiversity for public health
+  [<xref alt="10" rid="ref-Winkler2025Lancet" ref-type="bibr">10</xref>].
+  It addresses complex public health challenges at the interface between
+  human, animal, plant, and environmental health
+  [<xref alt="11" rid="ref-Rabinowitz2013Linksa" ref-type="bibr">11</xref>]
+  by calling for a paradigm shift in governance, finance,
+  capacity-building, and knowledge transfer and production, while
+  promoting collaboration between health professionals, veterinarians,
+  and biologists. The One Health Joint Plan of Action (OH JPA)
+  (2022-2026, recently extended to 2029) is an action-oriented framework
+  aimed at advancing One Health principles by 2029
+  [<xref alt="12" rid="ref-Organization2022One" ref-type="bibr">12</xref>].
+  Developed by the Quadripartite organizations, which is a strategic
+  partnership between the Food and Agriculture Organization of the
+  United Nations (FAO), the United Nations Environment Programme (UNEP),
+  the World Organisation for Animal Health (WOAH), and the World Health
+  Organization (WHO), the OH JPA contains 19 actions that countries can
+  take to improve One Health capacity-building, political commitment,
+  governance structure, funding, and knowledge systems. These actions
+  form six tracks that collectively seek to strengthen health systems
+  (track 1), prevent zoonotic epidemics and pandemics (track 2), control
+  endemic zoonotic, neglected tropical and vector-borne diseases (track
+  3), improve food safety (track 4), reduce antimicrobial resistance
+  (track 5), and integrate the environment into One Health (track 6). As
+  we enter the last few years of the plan, there is a need to generate
+  clear and objective information regarding the progress made since its
+  adoption in 2022. This evaluation is essential given the non-binding
+  nature of the OH JPA, as it would encourage effective policy
+  development by the States and inform the development of the next
+  version of the plan. However, there are currently no indicators for
+  monitoring the implementation of this plan.</p>
   <p>Biodiversity indicators are measures of changes in the state of
   biodiversity over time that track progress towards specific objectives
-  (<xref alt="Hébert et al., 2025" rid="ref-Hebert2025Selectinga" ref-type="bibr">Hébert
-  et al., 2025</xref>;
-  <xref alt="J. P. G. Jones et al., 2011" rid="ref-Jones2011Why" ref-type="bibr">J.
-  P. G. Jones et al., 2011</xref>). As such, they are intended to serve
-  several purposes, the main ones being to simplify complex phenomena
-  which are difficult to measure directly, and to improve accountability
-  and effectiveness through prioritization, evaluation and communication
-  of objectives and policies
-  (<xref alt="Amuasi &amp; Winkler, 2025" rid="ref-Amuasi2025Future" ref-type="bibr">Amuasi
-  &amp; Winkler, 2025</xref>;
-  <xref alt="Gudmundsson, 2003" rid="ref-Gudmundsson2003Policy" ref-type="bibr">Gudmundsson,
-  2003</xref>;
-  <xref alt="Nicholson et al., 2012" rid="ref-Nicholson2012Making" ref-type="bibr">Nicholson
-  et al., 2012</xref>). A solid example of monitoring framework can be
-  found in the Kunming-Montreal Global Biodiversity Framework (KM-GBF)
-  (<xref alt="UNEP, 2022a" rid="ref-KMGBF" ref-type="bibr">UNEP,
-  2022a</xref>), adopted in 2022 by the Parties to the Convention on
-  Biological Diversity (CBD). The KM-GBF aims to halt and reverse
-  biodiversity loss by 2030 through 4 general goals and 23 specific
-  targets, ranging from the restoration of degraded ecosystems to the
-  integration of biodiversity in decision-making. For the first time
-  since the CBD was signed in 1992, the KM-GBF includes a monitoring
-  framework
-  (<xref alt="UNEP, 2025" rid="ref-Monitoring" ref-type="bibr">UNEP,
-  2025</xref>) made up of 204 indicators that countries can use to
-  monitor these goals and targets. These indicators are classified in
-  four groups: headline (high-level), binary (yes/no questions),
-  component (technical), and complementary (supporting) indicators. Only
-  two of these groups (headline and binary indicators) are mandatory
-  when reporting national progress to the CBD. This reliance on policy
-  evaluation and indicators is in line with a broader trend that some
-  refer to as an “indicator industry”
-  (<xref alt="Lehtonen, 2015" rid="ref-Lehtonen2015Chapter" ref-type="bibr">Lehtonen,
-  2015</xref>), which aims to provide more precise and quantitative
-  assessments of policies. The CBD serves as a good example of how such
-  indicators constitute “soft instruments” capable of incentivizing
-  States to act when the international agreement is not legally binding
-  (<xref alt="Kirsop-Taylor, 2022" rid="ref-Kirsop-Taylor2022Chapter" ref-type="bibr">Kirsop-Taylor,
-  2022</xref>).</p>
+  [<xref alt="13" rid="ref-Jones2011Why" ref-type="bibr">13</xref>,<xref alt="14" rid="ref-Hebert2025Selectinga" ref-type="bibr">14</xref>].
+  As such, they are intended to serve several purposes, the main ones
+  being to simplify complex phenomena which are difficult to measure
+  directly, and to improve accountability and effectiveness through
+  prioritization, evaluation and communication of objectives and
+  policies
+  [<xref alt="15" rid="ref-Gudmundsson2003Policy" ref-type="bibr">15</xref>–<xref alt="17" rid="ref-Amuasi2025Future" ref-type="bibr">17</xref>].
+  A solid example of monitoring framework can be found in the
+  Kunming-Montreal Global Biodiversity Framework (KM-GBF)
+  [<xref alt="18" rid="ref-KMGBF" ref-type="bibr">18</xref>], adopted in
+  2022 by the Parties to the Convention on Biological Diversity (CBD).
+  The KM-GBF aims to halt and reverse biodiversity loss by 2030 through
+  4 general goals and 23 specific targets, ranging from the restoration
+  of degraded ecosystems to the integration of biodiversity in
+  decision-making. For the first time since the CBD was signed in 1992,
+  the KM-GBF includes a monitoring framework
+  [<xref alt="19" rid="ref-Monitoring" ref-type="bibr">19</xref>] made
+  up of 204 indicators that countries can use to monitor these goals and
+  targets. These indicators are classified in four groups: headline
+  (high-level), binary (yes/no questions), component (technical), and
+  complementary (supporting) indicators. Only two of these groups
+  (headline and binary indicators) are mandatory when reporting national
+  progress to the CBD. This reliance on policy evaluation and indicators
+  is in line with a broader trend that some refer to as an “indicator
+  industry”
+  [<xref alt="20" rid="ref-Lehtonen2015Chapter" ref-type="bibr">20</xref>],
+  which aims to provide more precise and quantitative assessments of
+  policies. The CBD serves as a good example of how such indicators
+  constitute “soft instruments” capable of incentivizing States to act
+  when the international agreement is not legally binding
+  [<xref alt="21" rid="ref-Kirsop-Taylor2022Chapter" ref-type="bibr">21</xref>].</p>
   <p>More recently, the Parties to the CBD also adopted the Global
   Action Plan on Biodiversity and Health (GAP-BH), which formally
   recognizes the links between biodiversity and human health
-  (<xref alt="UNEP, 2024" rid="ref-Global" ref-type="bibr">UNEP,
-  2024</xref>). The GAP-BH groups the targets of the KM-GBF into 14
-  thematic categories, encompassing a variety of topics ranging from
-  “Land and sea use” (category 1) to “Knowledge and engagement of
-  people” (category 14). Each thematic category has its own relevance to
-  human health. For example, the targets that fall under the “Land and
-  sea use” category, which include the “restoration of 30% of all
-  degraded ecosystems” (target 2) and the “conservation of 30% of land,
-  waters and seas” (target 3), contribute to “the continued provision of
-  nature’s contributions to people, which in turn support health and
-  reduce disease emergence and transmission among wildlife, livestock
-  and people”
-  (<xref alt="UNEP, 2024" rid="ref-Global" ref-type="bibr">UNEP,
-  2024</xref>). Because of the high relevance of all KM-GBF targets to
-  human health as described in UNEP
-  (<xref alt="2024" rid="ref-Global" ref-type="bibr">2024</xref>), we
-  hypothesized that a large proportion of the indicators of these
-  targets would also be relevant to health, and therefore to the
-  retroactive monitoring of the OH JPA. Given the recent increase in
-  prominence of the One Health concept following its introduction in the
-  Article 5 of the WHO Pandemic Agreement
-  (<xref alt="WHO, 2025" rid="ref-Who" ref-type="bibr">WHO,
-  2025</xref>), it is also crucial to anticipate on the reporting need
-  of a future high-level document for One Health, and to suggest
-  existing indicators and reporting processes that can support its
-  implementation.</p>
+  [<xref alt="22" rid="ref-Global" ref-type="bibr">22</xref>]. The
+  GAP-BH groups the targets of the KM-GBF into 14 thematic categories,
+  encompassing a variety of topics ranging from “Land and sea use”
+  (category 1) to “Knowledge and engagement of people” (category 14).
+  Each thematic category has its own relevance to human health. For
+  example, the targets that fall under the “Land and sea use” category,
+  which include the “restoration of 30% of all degraded ecosystems”
+  (target 2) and the “conservation of 30% of land, waters and seas”
+  (target 3), contribute to “the continued provision of nature’s
+  contributions to people, which in turn support health and reduce
+  disease emergence and transmission among wildlife, livestock and
+  people” [<xref alt="22" rid="ref-Global" ref-type="bibr">22</xref>].
+  Because of the high relevance of all KM-GBF targets to human health as
+  described in the GAP-BH, we hypothesized that a large proportion of
+  the indicators of these targets would also be relevant to health, and
+  therefore to the retrospective and prospective monitoring of the OH
+  JPA. Given the recent increase in prominence of the One Health
+  approach following its introduction in the Article 5 of the WHO
+  Pandemic Agreement
+  [<xref alt="23" rid="ref-Who" ref-type="bibr">23</xref>], it is also
+  crucial to anticipate on the reporting need of a future high-level
+  document for One Health (which could e.g. be adopted at a future
+  Conference of the Parties) and to suggest existing indicators and
+  reporting processes that could support its implementation.</p>
   <p>We argue that reusing indicators for both monitoring systems (the
   KM-GBF and the OH JPA) would improve their efficiency and reduce the
   workload of countries. During the vote of the KM-GBF monitoring
   framework, delegates warned that too many indicators could hinder
   monitoring, especially in less well-resourced nations
-  (<xref alt="Carroll et al., 2024" rid="ref-Carroll2024Lessons" ref-type="bibr">Carroll
-  et al., 2024</xref>). Colinas et al.
-  (<xref alt="2026" rid="ref-Colinas2026Issuesa" ref-type="bibr">2026</xref>)
-  present best practices in selecting indicators for monitoring One
+  [<xref alt="24" rid="ref-Carroll2024Lessons" ref-type="bibr">24</xref>].
+  Colinas et al.
+  [<xref alt="25" rid="ref-Colinas2026Issuesa" ref-type="bibr">25</xref>]
+  present best practices in developing indicators for monitoring One
   Health. They suggest to review existing indicators rather than
   devoting resources to designing a new standardized and aggregated
   single index such as the One Health Index
-  (<xref alt="de Moura et al., 2022" rid="ref-deMoura2022One" ref-type="bibr"><named-content content-type="nocase">de
-  Moura et al.</named-content>, 2022</xref>) and the Global One Health
-  Index
-  (<xref alt="Zhang et al., 2022" rid="ref-Zhang2022Global" ref-type="bibr">Zhang
-  et al., 2022</xref>). Our work serves as a first step in the framework
-  they propose by quantifying the extent to which the OH JPA is already
-  covered by existing biodiversity indicators. Moreover, in the absence
-  of a prior monitoring system, many of the KM-GBF indicators still lack
-  an agreed-upon methodology, both at the national and international
-  levels
-  (<xref alt="Affinito et al., 2025" rid="ref-Affinito2025Assessinga" ref-type="bibr">Affinito
-  et al., 2025</xref>): a further reason why pooling efforts would help
-  improve both this framework and the OH JPA. Despite these
-  difficulties, the indicators of the KM-GBF have ultimately achieved a
-  broad global consensus, and this grants them an important legitimacy
-  as reporting instruments in other context, whenever they are relevant.
-  Therefore, we aimed to identify the indicators of the KM-GBF
-  monitoring framework that are relevant to One Health monitoring.
-  First, we assessed the link between each of these indicators and
-  human, animal, plant, and environmental health, respectively. Then, we
-  evaluated the usability of the indicators for monitoring the specific
-  action tracks of the OH JPA. Our work shows that biodiversity
-  monitoring is an essential component of effective One Health
-  strategies.</p>
+  [<xref alt="26" rid="ref-deMoura2022One" ref-type="bibr">26</xref>]
+  and the Global One Health Index
+  [<xref alt="27" rid="ref-Zhang2022Global" ref-type="bibr">27</xref>].
+  Our work serves as a first step in the framework they propose by
+  quantifying the extent to which the OH JPA is already covered by
+  existing biodiversity indicators in the KM-GBF. Moreover, in the
+  absence of a prior monitoring system, many of the KM-GBF indicators
+  still lack an agreed-upon methodology, both at the national and
+  international levels
+  [<xref alt="28" rid="ref-Affinito2025Assessinga" ref-type="bibr">28</xref>]:
+  a further reason why pooling efforts would help improve both this
+  framework and the OH JPA. Despite these difficulties, the indicators
+  of the KM-GBF have ultimately achieved a broad global consensus, and
+  this grants them an important legitimacy as reporting instruments in
+  other context, whenever they are relevant. Therefore, our study aimed
+  to identify the indicators of the KM-GBF that could support the
+  assessment of the OH JPA. First, we assessed the link between each of
+  these indicators and human, animal, plant, and environmental health,
+  respectively. Then, we evaluated the potential usability of the
+  indicators for monitoring the specific action tracks of the OH JPA.
+  Our work highlights the important role of biodiversity monitoring in
+  effective One Health strategies.</p>
+</sec>
+<sec id="definitions">
+  <title>Definitions</title>
+  <sec id="what-are-animals-plants-and-the-environment-in-one-health">
+    <title>What are animals, plants, and the environment in One
+    Health?</title>
+    <p>The definitions of animals, plants, and the environment in One
+    Health are based more on institutional norms than on biological
+    realities. Here, we adhere to the delineation of these groups by
+    mandates of the four organizations that form the Quadripartite.
+    Humans are their own pillar of One Health and the primary focus of
+    the WHO. Animals and plants refer to <italic>domesticated</italic>
+    species only, a distinction we make to align more closely with the
+    mandates of the WOAH (animals) and FAO (plants). Therefore, we
+    include pets, livestock, and edible marine and freshwater species
+    captured from fisheries and aquaculture in the animal health pillar,
+    i.e. species mainly looked after by veterinarians and food
+    inspectors. Even though, biologically speaking, humans and wildlife
+    are also animals, they are not part of the animal health pillar.
+    Similarly, we include all cultivated plants used for food, fuel, and
+    medicine into the plant health pillar. Wildlife and uncultivated
+    plant species, such as wild fish and tree species used in forestry,
+    are part of the environment health pillar, alongside all other
+    species absent from the other three pillars. The environment health
+    pillar also includes whole ecosystems (natural and artificial),
+    which are central to UNEP’s mission. These definitions are aligned
+    with the core contributing sciences of the One Health approach,
+    i.e. human medicine, veterinary medicine, agriculture, and ecology
+    [<xref alt="29" rid="ref-Gibbs2014Evolution" ref-type="bibr">29</xref>,<xref alt="30" rid="ref-Lerner2017Comparison" ref-type="bibr">30</xref>].
+    While it may be biologically frustrating to work within this
+    framework, we emphasize that assigning groups of organisms to
+    specific organizations has the direct benefit of inscribing our work
+    within established systems of governance and reporting.</p>
+  </sec>
+  <sec id="what-is-health">
+    <title>What is health?</title>
+    <p>Throughout this manuscript, we use the overarching term “health”
+    when referring to the health of different species and the
+    environment, and refer to human, animal, plant, and environmental
+    health when wanting to differentiate. Health emerges differently
+    depending on the level of biological organization
+    [<xref alt="31" rid="ref-Lerner2015Concept" ref-type="bibr">31</xref>].
+    At the individual level, we use the WHO definition of health that
+    considers the overall well-being of individuals and their capacity
+    to function normally, which includes the absence of diseases
+    [<xref alt="32" rid="ref-Preamble" ref-type="bibr">32</xref>]. In
+    humans and domestic and wildlife animals, well-being is the ability
+    for an individual to satisfy its physical, mental, and behavioral
+    needs
+    [<xref alt="33" rid="ref-Webb2019What" ref-type="bibr">33</xref>],
+    whereas diseases are undesirable conditions often leading to pain,
+    suffering, or death. This is addressed, in the spirit of One Health,
+    holistically at the individual, populational, and global scale, and
+    therefore accounts for <italic>e.g.</italic> health system
+    preparedness. In plants, which are not conscious organisms
+    [<xref alt="34" rid="ref-Mallatt2021Debunking" ref-type="bibr">34</xref>],
+    health is the extent to which they are able to function
+    physiologically, and diseases are impediments to their normal
+    physiological functioning often leading to death
+    [<xref alt="35" rid="ref-Doring2012Concepts" ref-type="bibr">35</xref>].
+    Recent developments in One Health supplement the WHO definition by
+    highlighting the dynamic nature of health from a socioecological
+    perspective, particularly the capacity of an individual to adapt,
+    recover, and maintain biological functioning under changing
+    environmental conditions
+    [<xref alt="9" rid="ref-PanelOHHLEP2022Onea" ref-type="bibr">9</xref>,<xref alt="10" rid="ref-Winkler2025Lancet" ref-type="bibr">10</xref>].
+    At the ecosystem level, consisting of many species and their
+    interactions, health is ill-defined
+    [<xref alt="36" rid="ref-Schaeffer1988Ecosystem" ref-type="bibr">36</xref>].
+    The idea of ecosystem health, although ancient in Indigenous and
+    non-Western cosmological perspectives
+    [<xref alt="37" rid="ref-Hierro2005Land" ref-type="bibr">37</xref>,<xref alt="38" rid="ref-Descola2013Nature" ref-type="bibr">38</xref>],
+    has often been promoted as metaphorical
+    [<xref alt="39" rid="ref-Rapport1989What" ref-type="bibr">39</xref>,<xref alt="40" rid="ref-Costanza1999What" ref-type="bibr">40</xref>].
+    We consider environmental health as the extent to which an ecosystem
+    can maintain its biological and chemical processes, adapt to
+    changes, and sustain the conditions underpinning human, animal, and
+    plant health
+    [<xref alt="41" rid="ref-Jakobsson2012Sustainable" ref-type="bibr">41</xref>].
+    Healthy ecosystems are often characterized by high levels of
+    ecological integrity and biodiversity
+    [<xref alt="42" rid="ref-Ostfeld2017Biodiversity" ref-type="bibr">42</xref>].
+    Disturbances, such as extreme weather events or resource
+    exploitation, are the ecosystem analogue of diseases, and represent
+    degradations that usually lead to a decline in ecosystem
+    functioning. Environmental health also includes the health of
+    species that are part of the environment pillar of One Health,
+    e.g. wildlife and uncultivated plant species.</p>
+  </sec>
 </sec>
 <sec id="methods">
   <title>Methods</title>
-  <p>We qualitatively assessed the relevance of all 204 KM-GBF
-  indicators
-  (<xref alt="UNEP, 2025" rid="ref-Monitoring" ref-type="bibr">UNEP,
-  2025</xref>) to health. This was done independently by at least two
-  evaluators for each of the indicators, this process leading to a
-  consensus among the coauthors for all indicators. Specifically, we
-  evaluated the degree to which the indicators are linked to each of the
-  four pillars of One Health (i.e., to human, animal, plant, and
-  environmental heath), as well as their usability for monitoring the OH
-  JPA. Our assessments were informed by the metadata (rationale,
+  <p>We qualitatively assessed the relevance of all KM-GBF indicators
+  [<xref alt="19" rid="ref-Monitoring" ref-type="bibr">19</xref>] to
+  health. Specifically, we evaluated the degree to which the indicators
+  are linked to each of the four pillars of One Health (i.e., to human,
+  animal, plant, and environmental heath), as well as their potential
+  usability for monitoring the OH JPA. This was done independently by
+  two evaluators for each of the indicators, this process leading to a
+  consensus among the coauthors for all indicators. The first author
+  assessed all 204 indicators, while three other coauthors shared and
+  independently reassessed an equal portion of the indicators based on
+  their area of expertise, providing a brief justification for each
+  indicator. Our assessments were informed by the metadata (rationale,
   definition, method of computation, data sources, and scale of use) of
   the indicators provided by the World Conservation Monitoring Centre of
   the UN Environment Programme
-  (<xref alt="UNEP-WCMC, 2025" rid="ref-Indicators" ref-type="bibr">UNEP-WCMC,
-  2025</xref>), when available, looking for explicit considerations of
-  health. When such metadata was unavailable, assessments were
-  supplemented by expert elicitation. The result of this analysis and
-  the code to reproduce the figures are available on Zenodo
-  (https://doi.org/10.5281/zenodo.20085701).</p>
-  <boxed-text>
-  <p><bold>Box 1: What are animals, plants, and the environment in One
-  Health?</bold></p>
-  <p>The definitions of animals, plants, and the environment in One
-  Health are based more on institutional norms than on biological
-  realities. Here, we adhere to the delineation of these groups by
-  mandates of the four organizations that form the Quadripartite. Humans
-  are their own pillar of One Health and the primary focus of the WHO.
-  Animals and plants refer to <italic>domesticated</italic> species
-  only, a distinction we make to align more closely with the mandates of
-  the WOAH (animals) and FAO (plants). Therefore, we include pets,
-  livestock, and edible marine and freshwater species captured from
-  fisheries and aquaculture in the animal health pillar, i.e. species
-  mainly looked after by veterinarians and food inspectors. Even though,
-  biologically speaking, humans and wildlife are also animals, they are
-  not part of the animal health pillar. Similarly, we include all
-  cultivated plants used for food, fuel, and medicine into the plant
-  health pillar. Wildlife and uncultivated plant species, such as wild
-  fish and tree species used in forestry, are part of the environment
-  health pillar, alongside all other species absent from the other three
-  pillars. The environment health pillar also includes whole ecosystems
-  (natural and artificial), which are central to UNEP’s mission. These
-  definitions are aligned with the core contributing sciences of the One
-  Health approach, i.e. human medicine, veterinary medicine,
-  agriculture, and ecology
-  (<xref alt="Gibbs, 2014" rid="ref-Gibbs2014Evolution" ref-type="bibr">Gibbs,
-  2014</xref>;
-  <xref alt="Lerner &amp; Berg, 2017" rid="ref-Lerner2017Comparison" ref-type="bibr">Lerner
-  &amp; Berg, 2017</xref>). While it may be biologically frustrating to
-  work within this framework, we emphasize that assigning groups of
-  organisms to specific organizations has the direct benefit of
-  inscribing our work within established, and multilaterally
-  agreed-upon, systems of governance and reporting.</p>
-  </boxed-text>
-  <boxed-text>
-  <p><bold>Box 2: What is health?</bold></p>
-  <p>Throughout this manuscript, we use the overarching term “health”
-  when referring to the health of different species and the environment,
-  and refer to human, animal, plant, and environmental health when
-  wanting to differentiate. Health manifests differently depending on
-  the level of biological organization
-  (<xref alt="Lerner &amp; Berg, 2015" rid="ref-Lerner2015Concept" ref-type="bibr">Lerner
-  &amp; Berg, 2015</xref>). At the individual level, we use a broad
-  definition of health that considers the overall well-being of
-  individuals and their capacity to function normally, which includes
-  the absence of diseases
-  (<xref alt="WHO, 1948" rid="ref-Preamble" ref-type="bibr">WHO,
-  1948</xref>). In humans and domestic and wildlife animals, well-being
-  is the ability for an individual to satisfy its physical, mental, and
-  behavioral needs
-  (<xref alt="Webb et al., 2019" rid="ref-Webb2019What" ref-type="bibr">Webb
-  et al., 2019</xref>), whereas diseases are undesirable conditions
-  often leading to pain, suffering, or death. This is addressed, in the
-  spirit of One Health, holistically at the individual, populational,
-  and global scale, and therefore accounts for <italic>e.g.</italic>
-  health system preparedness. In plants, which are not conscious
-  organisms
-  (<xref alt="Mallatt et al., 2021" rid="ref-Mallatt2021Debunking" ref-type="bibr">Mallatt
-  et al., 2021</xref>), health is the extent to which they are able to
-  function physiologically, and diseases are impediments to their normal
-  physiological functioning often leading to death
-  (<xref alt="Döring et al., 2012" rid="ref-Doring2012Concepts" ref-type="bibr">Döring
-  et al., 2012</xref>). Because domesticated animals and plants are
-  mainly used for human consumption, animal and plant diseases have
-  important consequences for food security
-  (<xref alt="Garcia et al., 2020" rid="ref-Garcia2020One" ref-type="bibr">Garcia
-  et al., 2020</xref>;
-  <xref alt="Strange &amp; Scott, 2005" rid="ref-Srange2005Plant" ref-type="bibr">Strange
-  &amp; Scott, 2005</xref>). At the ecosystem level, consisting of many
-  species and their interactions, health is ill-defined
-  (<xref alt="Schaeffer et al., 1988" rid="ref-Schaeffer1988Ecosystem" ref-type="bibr">Schaeffer
-  et al., 1988</xref>). The idea of ecosystem health, although ancient
-  in Indigenous and non-Western cosmological perspectives
-  (<xref alt="Descola, 2013" rid="ref-Descola2013Nature" ref-type="bibr">Descola,
-  2013</xref>;
-  <xref alt="Hierro, 2005" rid="ref-Hierro2005Land" ref-type="bibr">Hierro,
-  2005</xref>), has often been promoted as metaphorical
-  (<xref alt="Costanza &amp; Mageau, 1999" rid="ref-Costanza1999What" ref-type="bibr">Costanza
-  &amp; Mageau, 1999</xref>;
-  <xref alt="Rapport, 1989" rid="ref-Rapport1989What" ref-type="bibr">Rapport,
-  1989</xref>). We consider environmental health as the extent to which
-  an ecosystem can maintain its biological and chemical processes and
-  adapt to changes
-  (<xref alt="Jakobsson, 2012" rid="ref-Jakobsson2012Sustainable" ref-type="bibr">Jakobsson,
-  2012</xref>). Disturbances, such as extreme weather events or resource
-  exploitation, are the ecosystem analogue of diseases, and represent
-  degradations that usually lead to a decline in ecosystem functioning.
-  Environmental health also includes the health of species that are part
-  of the environment pillar of One Health, e.g. wildlife and
-  uncultivated plant species.</p>
-  </boxed-text>
+  [<xref alt="43" rid="ref-Indicators" ref-type="bibr">43</xref>], when
+  available, looking for explicit considerations of health. When such
+  metadata was unavailable, assessments were supplemented by expert
+  elicitation. No formal scoring rubric or specific criteria were used
+  to prioritize open-ended, nuanced, and indicator-specific
+  justifications. Our assessments were also guided by the definitions of
+  human, animal, plant, and environmental health provided in the section
+  above. Small disagreements between the evaluators (assessments in
+  adjacent classes) were resolved by systematically retaining the
+  coauthor’s classification. For larger disagreements, the first author
+  reevaluated his original assessments based on the justifications
+  provided by the coauthors. The final classifications were reviewed and
+  approved by all of the coauthors. The spreadsheet containing the
+  assessment results is provided in the Supplementary Materials.</p>
   <sec id="assessing-the-link-between-km-gbf-indicators-and-health">
     <title>Assessing the link between KM-GBF indicators and
     health</title>
@@ -582,75 +576,108 @@ ambitious One Health actions.</p>
     connection, and no connection. An indicator was classified as
     directly connected to health when there is a direct causal
     relationship between the indicator and health. This is the case, for
-    instance, when the indicator directly measures a condition or
-    determinant of health. In contrast, an indicator was classified as
-    indirectly connected to health when there is an intermediary factor
-    between the indicator and health, and as potentially connected when
-    there are multiple intermediary factors or when its connection to
-    health is likely but difficult to certify. Finally, an indicator was
-    classified as not connected to health when the connection is
-    unlikely, unsupported by current scientific evidence, or absent. For
-    each of the four pillars of One Health, we counted the number of
-    indicators assigned to each category.</p>
+    instance, when the indicator is a direct measure of health, a
+    determinant of health (e.g., an ecological, social, political,
+    cultural, or economic determinant of health), or a management
+    intervention that directly impacts health. Considering these cases
+    together is consistent with the approach adopted by the KM-GBF
+    monitoring framework, which does not explicitly distinguish between
+    indicators measuring the state of biodiversity, the environmental
+    and anthropogenic pressures on biodiversity, our responses to
+    biodiversity loss, and the benefits people receive from nature
+    [<xref alt="44" rid="ref-ExpertInput2022" ref-type="bibr">44</xref>].
+    In contrast, an indicator was classified as indirectly connected to
+    health when there is an intermediary factor between the indicator
+    and the measure or determinant of health, and as potentially
+    connected when there are multiple intermediary factors or when its
+    connection to health is likely but difficult to certify. Finally, an
+    indicator was classified as not connected to health when the
+    connection is unlikely, unsupported by current scientific evidence,
+    or absent. For each of the four pillars of One Health, we counted
+    the number of indicators assigned to each category.</p>
     <p>For example, headline indicator 7.2 “Pesticide environment
     concentration and/or aggregated total applied toxicity” was
-    considered directly connected to human health because of the
-    toxicity of many pesticides under high level of exposure
-    (<xref alt="Kim et al., 2017" rid="ref-Kim2017Exposure" ref-type="bibr">Kim
-    et al., 2017</xref>). It was also considered directly connected to
-    animal, plant, and environmental health because the use of
-    pesticides can benefit the growth of cultivated plants through the
-    reduction of herbivory and competition, while being highly harmful
-    to animals and biodiversity
-    (<xref alt="Mahmood et al., 2016" rid="ref-Mahmood2016Effects" ref-type="bibr">Mahmood
-    et al., 2016</xref>). In contrast, component indicator 4.CT.1
-    “Number of plant and animal genetic resources for food and
-    agriculture secured in either medium- or long-term conservation
-    facilities” was considered indirectly connected to human health
-    because conserving genetic resources increases the resilience of
-    food systems to global disasters
-    (<xref alt="Esquinas-Alcázar, 2005" rid="ref-Esquinas-Alcazar2005Protecting" ref-type="bibr">Esquinas-Alcázar,
-    2005</xref>), which in turn protects human health. However, we did
-    not find any evidence of a link between this indicator and animal,
-    plant, or environmental health.</p>
+    considered directly connected to human health because it directly
+    measures an environmental determinant of health, many pesticides
+    being toxic to humans under high level of exposure
+    [<xref alt="45" rid="ref-Kim2017Exposure" ref-type="bibr">45</xref>].
+    It was also considered directly connected to animal, plant, and
+    environmental health because its use can directly impact the health
+    of many species in an ecosystem. The use of pesticides can benefit
+    the growth of cultivated plants through the reduction of herbivory
+    and competition, while simultaneously harming plant health through
+    their phytotoxicity. Pesticides may also be harmful to some animal
+    populations and the broader agroecosystem by disrupting vital
+    biological and ecological functions
+    [<xref alt="46" rid="ref-Mahmood2016Effects" ref-type="bibr">46</xref>].
+    In contrast, component indicator 4.CT.1 “Number of plant and animal
+    genetic resources for food and agriculture secured in either medium-
+    or long-term conservation facilities” was considered indirectly
+    connected to human health because the potential health impact of
+    this intervention occurs through an intermediary factor. Conserving
+    genetic resources increases the resilience of food systems to global
+    disasters
+    [<xref alt="47" rid="ref-Esquinas-Alcazar2005Protecting" ref-type="bibr">47</xref>],
+    which in turn protects human health. However, we did not find any
+    evidence of a link between this indicator and animal, plant, or
+    environmental health.</p>
   </sec>
-  <sec id="assessing-the-usability-of-km-gbf-indicators-for-monitoring-one-health-action-tracks">
+  <sec id="assessing-the-usability-of-km-gbf-indicators-for-monitoring-the-oh-jpa-action-tracks">
     <title>Assessing the usability of KM-GBF indicators for monitoring
-    One Health action tracks</title>
+    the OH JPA action tracks</title>
     <p>For each action track of the OH JPA, we classified the KM-GBF
     indicators into three categories: directly usable, usable after
-    adaptation, and not usable. Directly usable indicators can be used
-    in their current form to monitor the implementation of at least one
-    action in an action track. They can detect trends relevant to the
-    actions of the track and do not require adaptations. For example, we
-    qualified headline indicator 7.2 “Pesticide environment
-    concentration and/or aggregated total applied toxicity” as being
-    directly usable for monitoring the sixth action track because it is
-    a direct measure of environmental degradation and contamination. In
-    contrast, indicators usable after adaptation need to be slightly
-    modified before being used to monitor actions in an action track.
-    These adaptations should be small changes in the scale of
-    measurement, the data resolution, or the taxa monitored by the
-    indicator. For instance, headline indicator 7.2 was qualified as
-    being usable after adaptation for monitoring the fourth action track
-    on food safety risks. To be more relevant for this action track,
-    this indicator could refer more specifically to the use of
-    pesticides in agriculture. Finally, not usable indicators are
-    outside the scope of an action track or need to be greatly modified
-    before being used to monitor the implementation of an action
-    track.</p>
-    <p>We assessed usability for each action track independently,
-    i.e. an indicator can be useful for monitoring multiple action
-    tracks. For each action track, we counted the total number of
-    indicators in each category. We also counted the number of usable
-    indicators for the whole plan regardless of the action tracks. Then,
-    we partitioned these numbers based on the group of indicators in the
-    KM-GBF monitoring framework (i.e. headline, binary, component, and
-    complementary indicators) and the thematic categories of the GAP-BH.
-    Finally, for each action track where an indicator was considered
-    usable (either directly or after adaptation), we identified the most
-    relevant action that can be monitored by the indicator, and counted
-    the number of indicators associated with each action.</p>
+    adaptation, and not usable. Directly usable indicators have the
+    potential to be used in their current form to monitor the
+    implementation of at least one action in an action track. They can
+    detect trends relevant to the actions of the track and do not
+    require adaptations. For example, we qualified headline indicator
+    7.2 “Pesticide environment concentration and/or aggregated total
+    applied toxicity” as being directly usable for monitoring the sixth
+    action track because it is a direct measure of environmental
+    degradation and contamination. In contrast, indicators usable after
+    adaptation need to be slightly modified before being used to monitor
+    actions in an action track. These adaptations should be small
+    changes in the scale of measurement, the data resolution, the
+    methodology or the taxa monitored by the indicator. For instance,
+    headline indicator 7.2 was qualified as being usable after
+    adaptation for monitoring the fourth action track on food safety
+    risks. To be more relevant for this action track, this indicator
+    could be restricted to the use of pesticides in agricultural areas
+    rather than the whole environment. Finally, not usable indicators
+    are outside the scope of an action track or need to be greatly
+    modified before being used to monitor the implementation of an
+    action track. Headline indicator 7.2, for example, was classified as
+    being not usable for the third action track on endemic zoonotic,
+    neglected tropical, and vector-borne diseases. Adapting this
+    indicator to the third action track would require substantial
+    changes to its data collection and methodology. Specifically, it
+    would need to focus on the public health use of pesticides in
+    treated areas and assess the risks on selected vector groups. To
+    determine whether the required adaptations were minor or major, we
+    assessed whether adapting the existing indicator to the action track
+    would require more efforts and resources than creating and
+    monitoring an entirely new indicator. These three categories
+    (directly usable, usable after adaptation, and not usable) represent
+    the conceptual relevance and potential usability of indicators, not
+    their demonstrated capacity to monitor actions. Metrics of indicator
+    quality such as validity, reliability, sensitivity, specificity,
+    feasibility, data completeness, and outcome attribution, which
+    should be evaluated before using existing indicators for a new
+    purpose, are not considered in the current study.</p>
+    <p>We assessed potential usability for each action track
+    independently, i.e. an indicator could potentially be useful for
+    monitoring multiple action tracks. For each action track, we counted
+    the total number of indicators in each category. We also counted the
+    number of potentially usable indicators for the whole plan
+    regardless of the action tracks. Then, we partitioned these numbers
+    based on the group of indicators in the KM-GBF monitoring framework
+    (i.e. headline, binary, component, and complementary indicators) and
+    the thematic categories of the GAP-BH. Finally, for each action
+    track where an indicator was considered potentially usable (either
+    directly or after adaptation), we identified the most relevant
+    action that could be monitored by the indicator, and counted the
+    number of indicators associated with each action.</p>
   </sec>
 </sec>
 <sec id="results-and-discussion">
@@ -661,7 +688,7 @@ ambitious One Health actions.</p>
     indirectly connected to either human, animal, plant, or
     environmental health, with approximately 55% of indicators being
     directly connected to health. This signifies that monitoring the
-    state, benefits, and pressure of biodiversity and our responses to
+    state, benefits, and pressure on biodiversity and our responses to
     biodiversity loss provides extensive health information. In
     <xref alt="Figure 1" rid="fig-link">Figure 1</xref>, we show the
     number of indicators that are directly, indirectly, potentially, and
@@ -669,12 +696,11 @@ ambitious One Health actions.</p>
     of directly connected indicators is, as expected, slightly higher
     for environmental health (41% of indicators) compared to human
     (27%), animal (26%), and plant (28%) health, mostly because the
-    environment trivially contains most of biodiversity. However, this
-    difference is less pronounced after adding indirectly connected
-    indicators (63% for environmental health compared to 56%, 53%, and
-    51% respectively for human, animal, and plant health), highlighting
-    the multiple pathways through which biodiversity and health are
-    connected.</p>
+    environment contains most of biodiversity. However, this difference
+    is less pronounced after adding indirectly connected indicators (63%
+    for environmental health compared to 56%, 53%, and 51% respectively
+    for human, animal, and plant health), highlighting the multiple
+    pathways through which biodiversity and health are connected.</p>
     <fig id="fig-link">
       <caption><p>Figure 1: <bold>Number of indicators of the
       Kunming-Montreal Global Biodiversity Framework linked with human,
@@ -691,84 +717,88 @@ ambitious One Health actions.</p>
     progress made towards these targets, they also measure the progress
     made towards a healthier planet. However, we did not expect that
     comparable numbers of indicators would be linked to the four pillars
-    of One Health, indicating that similar amount of biodiversity
-    information can be reused, either directly or indirectly, to monitor
-    human, animal, plant, and environmental health. This result
-    therefore suggests that the core components of One Health can all be
-    meaningfully informed by biodiversity monitoring.</p>
+    of One Health, indicating that similar amount of information can be
+    reused, either directly or indirectly, to monitor human, animal,
+    plant, and environmental health. This suggests that the core
+    components of One Health can all be informed by biodiversity
+    monitoring.</p>
   </sec>
-  <sec id="usability-of-km-gbf-indicators-for-monitoring-one-health-action-tracks">
-    <title>Usability of KM-GBF indicators for monitoring One Health
+  <sec id="usability-of-km-gbf-indicators-for-monitoring-the-oh-jpa-action-tracks">
+    <title>Usability of KM-GBF indicators for monitoring the OH JPA
     action tracks</title>
-    <p>The vast majority of KM-GBF indicators (91%) can be used either
-    directly or after adaptation to monitor the OH JPA action tracks,
-    and around 74% of indicators can be used directly. This signifies
-    that we can already do an extensive evaluation of One Health actions
-    with existing data and methodologies. However, we show in
+    <p>The vast majority of KM-GBF indicators (91%) have the potential
+    to be used either directly or after adaptation to monitor the OH JPA
+    action tracks, and around 74% of indicators could potentially be
+    used directly. This suggests that existing KM-GBF indicators may
+    provide a substantial starting point for monitoring many aspects of
+    the OH JPA, although their suitability for evaluating implementation
+    and outcomes would require further validation. However, we show in
     <xref alt="Figure 2" rid="fig-use-all">Figure 2</xref> that the
-    usability of indicators greatly differs depending on the action
-    track. The proportion of usable indicators varies from 20% for the
-    fifth action track on antimicrobial resistance (4% of directly
-    usable indicators) to 79% for the sixth action track on the
-    integration of the environment into One Health (62% of directly
-    usable indicators). The high proportion of usable indicators for the
-    sixth action track is not surprising given that the KM-GBF is a
-    multilateral environmental agreement that aims to protect species
-    and restore ecosystems. The low proportion of indicators that can
+    potential usability of the indicators greatly differs depending on
+    the action track. The proportion of potentially usable indicators
+    varies from 20% for the fifth action track on antimicrobial
+    resistance (4% of potentially directly usable indicators) to 79% for
+    the sixth action track on the integration of the environment into
+    One Health (62% of potentially directly usable indicators). The high
+    proportion of potentially usable indicators for the sixth action
+    track is not surprising given that the KM-GBF is a multilateral
+    environmental agreement that aims to protect species and restore
+    ecosystems. The low proportion of indicators that can potentially
     monitor actions in the fifth action track could be due to the
     characteristics of these actions, which are more focused on
     collaboration, capacity-building and awareness-raising than the
     decrease and prevention of antimicrobial resistance through
     biodiversity. Similarly, the actions in the third action track on
     endemic zoonotic, neglected tropical, and vector-borne diseases,
-    which can only be monitored by 33% of the indicators, are more
-    centered on capacity-building and less on the drivers and inhibitors
-    of infectious diseases, especially in comparison to the actions of
-    the second action track on zoonotic epidemics and pandemics. These
-    differences suggest that, although the KM-GBF monitoring framework
-    can greatly support One Health agencies by reducing the need to
-    develop, gain expertise in, and monitor new indicators at the
-    intersection of biodiversity and health, additional work is still
-    needed to equally cover all aspects of the plan.</p>
+    which could potentially be monitored by only 33% of the indicators,
+    are more centered on capacity-building and less on the drivers and
+    inhibitors of infectious diseases, especially in comparison to the
+    actions of the second action track on zoonotic epidemics and
+    pandemics. These differences suggest that, although the KM-GBF
+    monitoring framework could greatly reduce the need to develop, gain
+    expertise in, and monitor new indicators for the OH JPA, additional
+    work is still needed to equally cover all aspects of the plan.</p>
     <fig id="fig-use-all">
       <caption><p>Figure 2: <bold>Number of indicators of the
-      Kunming-Montreal Global Biodiversity Framework that can be used to
-      monitor at least one action in each of the action tracks of the
-      One Health Joint Plan of Action.</bold> The opaque bars represent
-      directly usable indicators, whereas the transparent bars represent
-      those usable after adaptation. The proportion of usable indicators
+      Kunming-Montreal Global Biodiversity Framework that could
+      potentially be used to monitor at least one action in each of the
+      action tracks of the One Health Joint Plan of Action.</bold> The
+      opaque bars represent potentially directly usable indicators,
+      whereas the transparent bars represent those potentially usable
+      after adaptation. The proportion of potentially usable indicators
       (either directly or after adaptation) for each action track is
       indicated. The bottom bar and proportion designate the indicators
-      that can monitor at least one action in the whole
+      that can potentially monitor at least one action in the whole
       plan.</p></caption>
       <graphic mimetype="image" mime-subtype="png" xlink:href="figures/usability_all.png" />
     </fig>
     <p>The number of indicators associated with each action in the OH
     JPA is presented in
     <xref alt="Table 1" rid="tbl-letters">Table 1</xref>. There are high
-    discrepancies in the usability of indicators between actions. The
-    total number of usable indicators (either directly or after
-    adaptation) varies from 1 (action 5.3: Strengthen global AMR
-    governance structures) to 108 (action 6.1: Protect, restore, and
-    prevent the degradation of ecosystems and the wider environment).
-    Within a single action track, the biggest differences are found in
-    the sixth action track, where only 12 indicators were associated to
-    action 6.4 whereas 108 indicators were associated to action 6.1 This
-    result shows that the KM-GBF monitoring framework can provide
-    substantial information for some of the actions, but it also further
-    highlights the need to identify or develop new indicators for
-    specific actions of the plan, even within the action tracks that can
-    be monitored by numerous indicators, such as action track 6.</p>
+    discrepancies in the potential usability of indicators between
+    actions. The total number of potentially usable indicators (either
+    directly or after adaptation) varies from 1 (action 5.3: Strengthen
+    global AMR governance structures) to 108 (action 6.1: Protect,
+    restore, and prevent the degradation of ecosystems and the wider
+    environment). Within a single action track, the biggest differences
+    are found in the sixth action track, where only 12 indicators were
+    associated to action 6.4 whereas 108 indicators were associated to
+    action 6.1 This result shows that the KM-GBF monitoring framework
+    can provide substantial information for some of the actions, but it
+    also further highlights the need to identify or develop new
+    indicators for specific actions of the plan, even within the action
+    tracks that could potentially be monitored by numerous indicators,
+    such as action track 6.</p>
     <fig id="tbl-letters">
       <caption><p>Table 1: <bold>Number of indicators of the
-      Kunming-Montreal Global Biodiversity Framework that can be used
-      directly and after adaptation to monitor each of the actions of
-      the One Health Joint Plan of Action.</bold> The total number of
-      usable indicators for each action track is indicated in the
-      highlighted blue lines. A specific indicator can be used to
-      monitor multiple action tracks, but only the most relevant action
-      in each action track was identified for each
-      indicator.</p></caption>
+      Kunming-Montreal Global Biodiversity Framework that could
+      potentially be used directly and after adaptation to monitor each
+      of the actions of the One Health Joint Plan of Action.</bold> The
+      total number of potentially usable indicators for each action
+      track is indicated in the highlighted blue lines. A specific
+      indicator could be used to monitor multiple action tracks, but
+      only the most relevant action in each action track was identified
+      for each indicator.</p></caption>
       <table-wrap>
         <table>
           <colgroup>
@@ -993,103 +1023,165 @@ ambitious One Health actions.</p>
         </table>
       </table-wrap>
     </fig>
-    <p>Most KM-GBF indicators can be used to monitor the action tracks,
-    for each of the groups of indicators in the KM-GBF monitoring
-    framework (<xref alt="Figure 3" rid="fig-use-cat">Figure 3</xref>).
-    We evaluated that 100% of headline indicators (27/27), 93% of binary
+    <p>Most KM-GBF indicators could potentially be used to monitor the
+    OH JPA action tracks, in each of the groups of indicators in the
+    KM-GBF monitoring framework
+    (<xref alt="Figure 3" rid="fig-use-cat">Figure 3</xref>). We
+    evaluated that 100% of headline indicators (27/27), 93% of binary
     indicators (14/15), 94% of component indicators (49/52), and 87% of
-    complementary indicators (96/110) can be used, either directly or
-    after adaptation, to monitor at least one action track. Headline and
-    binary indicators are the only two mandatory groups of indicators,
-    i.e. that Parties need to include in their national biodiversity
-    reports. The high proportion of headline and binary indicators is
-    encouraging, because it indicates that the information most likely
-    to figure in national reports will be reusable for evaluating the
-    implementation of the OH JPA. On the other hand, the high
-    reusability of component and complementary indicators, which are
-    currently optional, should be seen as an additional incentive to
-    measure them.</p>
+    complementary indicators (96/110) could potentially be used, either
+    directly or after adaptation, to monitor at least one action track.
+    Headline and binary indicators are the only two mandatory groups of
+    indicators, i.e. that Parties need to include in their national
+    biodiversity reports. The high proportion of relevant headline and
+    binary indicators is encouraging, because it indicates that the
+    information most likely to figure in national reports could
+    potentially be reusable for evaluating the implementation of the OH
+    JPA. On the other hand, the high reusability of component and
+    complementary indicators, which are currently optional, should be
+    seen as an additional incentive to measure them.</p>
     <fig id="fig-use-cat">
       <caption><p>Figure 3: <bold>Proportion of indicators of the
-      Kunming-Montreal Global Biodiversity Framework that can be used to
-      monitor at least one action in each of the action tracks of the
-      One Health Joint Plan of Action, partitioned by the different
-      groups of indicators.</bold> The number of indicators in each
-      group is indicated in parentheses. The opaque bars represent
-      directly usable indicators, whereas the transparent bars represent
-      those usable after adaptation. The gray bars designate the
-      indicators that can monitor at least one action in the whole
+      Kunming-Montreal Global Biodiversity Framework that could
+      potentially be used to monitor at least one action in each of the
+      action tracks of the One Health Joint Plan of Action, partitioned
+      by the different groups of indicators.</bold> The number of
+      indicators in each group is indicated in parentheses. The opaque
+      bars represent potentially directly usable indicators, whereas the
+      transparent bars represent those potentially usable after
+      adaptation. The gray bars designate the indicators that could
+      potentially monitor at least one action in the whole
       plan.</p></caption>
       <graphic mimetype="image" mime-subtype="png" xlink:href="figures/usability_categories.png" />
     </fig>
     <p>For each thematic category of the GAP-BH, at least 89% of
-    indicators can be used, either directly or after adaptation, for
-    monitoring at least one action track, except in the “Knowledge and
-    engagement of people” category, where only 52% of the indicators can
-    be used (<xref alt="Figure 4" rid="fig-use-GAP">Figure 4</xref>).
-    This suggests that every sector of the KM-GBF monitoring framework,
-    from “Nature’s contribution to people” to “Species management”, is
-    relevant for One Health, even though there are wide variations in
-    the action track most relevant for each category. For instance, the
-    three indicators under “Urban areas” can only be used after
+    indicators could potentially be used, either directly or after
+    adaptation, for monitoring at least one action track, except in the
+    “Knowledge and engagement of people” category, where only 52% of the
+    indicators could potentially be used
+    (<xref alt="Figure 4" rid="fig-use-GAP">Figure 4</xref>). This
+    suggests that every sector of the KM-GBF monitoring framework, from
+    “Nature’s contribution to people” to “Species management”, could be
+    relevant to the OH JPA, even though there are wide variations in the
+    action track most relevant for each category. For instance, the
+    three indicators under “Urban areas” could only be used after
     adaptation to monitor the action tracks, apart from tracks 1 and 6,
     yet they do not capture actions related to antimicrobial resistance
     (track 5). <xref alt="Figure 4" rid="fig-use-GAP">Figure 4</xref>
-    also shows that all indicators that can directly monitor the fifth
-    action track on antimicrobial resistance are in the “Access and
-    benefit-sharing” and “Biosafety and biotechnology” categories,
-    further emphasizing the importance of collaboration,
+    also shows that all indicators that could potentially directly
+    monitor the fifth action track on antimicrobial resistance are in
+    the “Access and benefit-sharing” and “Biosafety and biotechnology”
+    categories, further emphasizing the importance of collaboration,
     capacity-building and awareness-raising set forth in this action
     track.</p>
     <fig id="fig-use-GAP">
       <caption><p>Figure 4: <bold>Proportion of indicators of the
-      Kunming-Montreal Global Biodiversity Framework that can be used to
-      monitor at least one action in each of the action tracks of the
-      One Health Joint Plan of Action, partitioned by the different
-      thematic categories of the Global Action Plan on Biodiversity and
-      Health.</bold> The number of indicators in each thematic category
-      is indicated in parentheses. The thematic category of an indicator
-      was assigned based on the thematic category of its target.
-      Indicators that monitor goals A, B, C, and D of the
-      Kunming-Montreal Global Biodiversity Framework are not assigned to
-      any thematic category. The opaque bars represent directly usable
-      indicators, whereas the transparent bars represent those usable
-      after adaptation. The gray bars designate the indicators that can
-      monitor at least one action in the whole plan.</p></caption>
+      Kunming-Montreal Global Biodiversity Framework that could
+      potentially be used to monitor at least one action in each of the
+      action tracks of the One Health Joint Plan of Action, partitioned
+      by the different thematic categories of the Global Action Plan on
+      Biodiversity and Health.</bold> The number of indicators in each
+      thematic category is indicated in parentheses. The thematic
+      category of an indicator was assigned based on the thematic
+      category of its target. Indicators that monitor goals A, B, C, and
+      D of the Kunming-Montreal Global Biodiversity Framework are not
+      assigned to any thematic category. The opaque bars represent
+      potentially directly usable indicators, whereas the transparent
+      bars represent those potentially usable after adaptation. The gray
+      bars designate the indicators that could potentially monitor at
+      least one action in the whole plan.</p></caption>
       <graphic mimetype="image" mime-subtype="png" xlink:href="figures/usability_GAP.png" />
     </fig>
+    <p>These findings reveal substantial conceptual overlap between the
+    KM-GBF indicators and the OH JPA action tracks. However, these
+    indicators alone cannot capture the full scope of the OH JPA action
+    tracks. The KM-GBF monitoring framework collects information
+    regarding biodiversity, environmental pressures, conservation
+    responses, and nature’s contributions to people. In comparison, many
+    OH JPA action tracks focus on governance, capacity-building,
+    financing, policy development, and collaboration across disciplines,
+    sectors, and countries. Therefore, while the KM-GBF indicators
+    provide valuable information on the ecological dimensions of the
+    action tracks, they provide fewer information on their governance
+    and institutional dimensions, as shown by the limited coverage of
+    the third and fifth action tracks. Nevertheless, the KM-GBF
+    indicators could support One Health policy-making by improving our
+    understanding of the interlinkages between biodiversity and health,
+    i.e. they should be used as a diagnostic tool rather than a
+    management tool tailored to the specific actions of the OH JPA
+    [<xref alt="48" rid="ref-Hillebrand2025Operationala" ref-type="bibr">48</xref>].
+    Incorporating biodiversity monitoring into a One Health monitoring
+    programme represents one of several steps towards better accounting
+    for external forces that influence health system performance and
+    policy making, alongside established social, political, cultural,
+    and economic determinants of health.</p>
   </sec>
 </sec>
 <sec id="conclusion">
   <title>Conclusion</title>
-  <p>Instead of developing and measuring new indicators, which can be
-  resource-intensive, the high reusability of the KM-GBF indicators for
-  monitoring the implementation of the OH JPA can increase the
-  efficiency of both monitoring systems. The environmental sector can
-  meaningfully contribute to One Health efforts by sharing their data,
-  tools, and expertise with national One Health agencies, which can in
-  turn provide further incentives and means to measure relevant
-  indicators. Making indicators serve more than one purpose can also
-  improve the efficiency of public and private spending by avoiding
-  duplication of work. Reusing existing indicators can thus greatly
-  reduce the workload of countries that are part of different
-  multilateral environmental agreements with overlapping objectives.
-  However, additional effort is needed to identify or develop new
-  indicators to monitor the action tracks where few KM-GBF indicators
-  were found to be usable. These gaps could be filled by finding
-  existing indicators in other multilateral environmental agreements,
-  such as the global indicator framework of the Sustainable Development
-  Goals (SDGs). Nevertheless, the high reusability of the KM-GBF
-  indicators can greatly facilitate the monitoring of One Health action
-  tracks. Putting in the work to monitor the implementation of the OH
-  JPA will be an essential step to ensure it is effectively put into
-  action and meets its goals. As Parties to the CBD submit their
-  National Biodiversity Strategies and Action Plans (NBSAPs) with the
-  monitored indicators
-  (<xref alt="UNEP, 2022b" rid="ref-Mechanisms" ref-type="bibr">UNEP,
-  2022b</xref>), large amounts of new data will become available for the
-  retrospsective assessment of the progress made on the ambitious One
+  <p>This study suggests that a large number of KM-GBF indicators could
+  potentially be used, either directly or after adaptation, to monitor
+  the implementation of the OH JPA action tracks. Instead of developing
+  and measuring new indicators, which can be resource-intensive, these
+  indicators could provide valuable ecological information, provided
+  their quality and suitability for monitoring the OH JPA action tracks
+  are carefully assessed. However, practical challenges regarding the
+  data collection and methodological development of the KM-GBF
+  indicators remain. Many indicators are still under development, lack a
+  clear standardized methodology, are not adequately monitored, or have
+  limited baseline data. We argue that reusing indicators could increase
+  the efficiency of both monitoring systems: the environmental sector
+  could meaningfully contribute to One Health efforts by sharing their
+  data, tools, and expertise, whereas the use of KM-GBF indicators by
+  One Health agencies could provide further incentives to fill gaps in
+  biodiversity data and methodological development. Moreover, as Parties
+  to the CBD submit their National Biodiversity Strategies and Action
+  Plans (NBSAPs) with the monitored indicators
+  [<xref alt="49" rid="ref-Mechanisms" ref-type="bibr">49</xref>], large
+  amounts of new data will become available for the retrospsective and
+  prospective assessment of the progress made on the ambitious One
   Health actions.</p>
+  <p>Our evaluation of the reusability of KM-GBF indicators for
+  monitoring the OH JPA represents an initial step towards monitoring
+  One Health actions more broadly. Although globally relevant, the OH
+  JPA may not fully reflect local priorities and implementation
+  pathways. The relevance of KM-GBF indicators to other One Health
+  frameworks, such as national One Health strategies and action plans,
+  remains to be assessed. As outlined in our approach, conducting this
+  evaluation could ultimately reduce the workload of countries by making
+  indicators serve more than one purpose, thereby avoiding duplication
+  of work. Additional effort is also needed to identify or develop new
+  indicators to monitor the OH JPA action tracks where few KM-GBF
+  indicators were found to be potentially usable. These gaps could be
+  filled by finding existing indicators in other multilateral
+  environmental agreements, such as the global indicator framework of
+  the Sustainable Development Goals (SDGs). Putting in the work to
+  develop comprehensive monitoring frameworks for the OH JPA and other
+  One Health frameworks will be an essential step to ensure they are
+  effectively put into action and meet their goals.</p>
+</sec>
+<sec id="author-contributions">
+  <title>Author contributions</title>
+  <p><bold>FB:</bold> writing – original draft, writing – review &amp;
+  editing, formal analysis, data curation, investigation, methodology,
+  software validation, visualization. <bold>CB:</bold> writing – review
+  &amp; editing, validation. <bold>CC:</bold> writing – review &amp;
+  editing, conceptualization supervision, validation. <bold>EE:</bold>
+  writing – review &amp; editing, data curation, investigation,
+  validation. <bold>GMA:</bold> writing – review editing, data curation,
+  investigation, validation. <bold>AP:</bold> writing – review &amp;
+  editing, conceptualization, data curation investigation, project
+  administration, supervision, validation. <bold>TP:</bold> writing –
+  review &amp; editing, funding acquisition, conceptualization, data
+  curation, investigation, methodology, project administration,
+  supervision, validation.</p>
+</sec>
+<sec id="data-availability-statement">
+  <title>Data availability statement</title>
+  <p>All data generated in this study and the code to reproduce the
+  figures are available on Zenodo
+  (https://doi.org/10.5281/zenodo.20085701). The spreadsheet containing
+  the indicator assessment results is provided in Supp Mat.</p>
 </sec>
 <sec id="acknowledgments">
   <title>Acknowledgments</title>
@@ -1406,21 +1498,14 @@ ambitious One Health actions.</p>
       <lpage>953</lpage>
     </element-citation>
   </ref>
-  <ref id="ref-Garcia2020One">
-    <element-citation publication-type="article-journal">
+  <ref id="ref-ExpertInput2022">
+    <element-citation>
       <person-group person-group-type="author">
-        <name><surname>Garcia</surname><given-names>Sara N.</given-names></name>
-        <name><surname>Osburn</surname><given-names>Bennie I.</given-names></name>
-        <name><surname>Jay-Russell</surname><given-names>Michele T.</given-names></name>
+        <name><surname>UNEP</surname></name>
       </person-group>
-      <article-title>One Health for Food Safety, Food Security, and Sustainable Food Production</article-title>
-      <source>Frontiers in Sustainable Food Systems</source>
-      <publisher-name>Frontiers</publisher-name>
-      <year iso-8601-date="2020">2020</year>
-      <date-in-citation content-type="access-date"><year iso-8601-date="2026-05-05">2026</year><month>05</month><day>05</day></date-in-citation>
-      <volume>4</volume>
-      <issn>2571-581X</issn>
-      <pub-id pub-id-type="doi">10.3389/fsufs.2020.00001</pub-id>
+      <article-title>Expert Input to the Post-2020 Global Biodiversity Framework: Transformative actions on all drivers of biodiversity loss are urgently required to achieve the global goals by 2050</article-title>
+      <publisher-name>United Nations Environment Programme. Decisions no. CBD/WG2020/3/INF/11 and CBD/SBSTTA/24/INF/31</publisher-name>
+      <year iso-8601-date="2022">2022</year>
     </element-citation>
   </ref>
   <ref id="ref-Gibbs2014Evolution">
@@ -1502,6 +1587,34 @@ ambitious One Health actions.</p>
       <publisher-name>IWGIA</publisher-name>
       <year iso-8601-date="2005">2005</year>
       <isbn>978-87-91563-11-9</isbn>
+    </element-citation>
+  </ref>
+  <ref id="ref-Hillebrand2025Operationala">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Hillebrand</surname><given-names>Helmut</given-names></name>
+        <name><surname>Dajka</surname><given-names>Jan-Claas</given-names></name>
+        <name><surname>Halbach</surname><given-names>Maurits</given-names></name>
+        <name><surname>Happe</surname><given-names>Anika</given-names></name>
+        <name><surname>Röchert</surname><given-names>Ralf</given-names></name>
+        <name><surname>Seppelt</surname><given-names>Ralf</given-names></name>
+        <name><surname>Settele</surname><given-names>Josef</given-names></name>
+        <name><surname>Weitere</surname><given-names>Markus</given-names></name>
+        <name><surname>Winter</surname><given-names>Marten</given-names></name>
+        <name><surname>Zinngrebe</surname><given-names>Yves</given-names></name>
+        <name><surname>Hodapp</surname><given-names>Dorothee</given-names></name>
+      </person-group>
+      <article-title>Operational perspectives for biodiversity indicators</article-title>
+      <source>Ecological Solutions and Evidence</source>
+      <publisher-name>John Wiley &amp; Sons, Ltd</publisher-name>
+      <year iso-8601-date="2025">2025</year>
+      <date-in-citation content-type="access-date"><year iso-8601-date="2026-10-14">2026</year><month>10</month><day>14</day></date-in-citation>
+      <volume>6</volume>
+      <issue>4</issue>
+      <issn>2688-8319</issn>
+      <pub-id pub-id-type="doi">10.1002/2688-8319.70134</pub-id>
+      <fpage>e70134</fpage>
+      <lpage></lpage>
     </element-citation>
   </ref>
   <ref id="ref-Indicators">
@@ -1801,6 +1914,24 @@ ambitious One Health actions.</p>
       <isbn>978-92-4-005913-9</isbn>
     </element-citation>
   </ref>
+  <ref id="ref-Ostfeld2017Biodiversity">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Ostfeld</surname><given-names>Richard S.</given-names></name>
+      </person-group>
+      <article-title>Biodiversity loss and the ecology of infectious disease</article-title>
+      <source>The Lancet Planetary Health</source>
+      <publisher-name>Elsevier</publisher-name>
+      <year iso-8601-date="2017">2017</year>
+      <date-in-citation content-type="access-date"><year iso-8601-date="2026-10-13">2026</year><month>10</month><day>13</day></date-in-citation>
+      <volume>1</volume>
+      <issue>1</issue>
+      <issn>2542-5196</issn>
+      <pub-id pub-id-type="doi">10.1016/S2542-5196(17)30010-4</pub-id>
+      <fpage>e2</fpage>
+      <lpage>e3</lpage>
+    </element-citation>
+  </ref>
   <ref id="ref-PanelOHHLEP2022Onea">
     <element-citation publication-type="article-journal">
       <person-group person-group-type="author">
@@ -1947,25 +2078,6 @@ ambitious One Health actions.</p>
       <pub-id pub-id-type="doi">10.1007/BF01873258</pub-id>
       <fpage>445</fpage>
       <lpage>455</lpage>
-    </element-citation>
-  </ref>
-  <ref id="ref-Srange2005Plant">
-    <element-citation publication-type="article-journal">
-      <person-group person-group-type="author">
-        <name><surname>Strange</surname><given-names>Richard N.</given-names></name>
-        <name><surname>Scott</surname><given-names>Peter R.</given-names></name>
-      </person-group>
-      <article-title>Plant Disease: A Threat to Global Food Security</article-title>
-      <source>Annual Review of Phytopathology</source>
-      <publisher-name>Annual Reviews</publisher-name>
-      <year iso-8601-date="2005">2005</year>
-      <date-in-citation content-type="access-date"><year iso-8601-date="2026-05-05">2026</year><month>05</month><day>05</day></date-in-citation>
-      <volume>43</volume>
-      <issue>Volume 43, 2005</issue>
-      <issn>0066-4286, 1545-2107</issn>
-      <pub-id pub-id-type="doi">10.1146/annurev.phyto.43.113004.133839</pub-id>
-      <fpage>83</fpage>
-      <lpage>116</lpage>
     </element-citation>
   </ref>
   <ref id="ref-Webb2019What">
